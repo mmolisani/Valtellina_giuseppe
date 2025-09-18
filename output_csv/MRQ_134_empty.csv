@@ -1,0 +1,252 @@
+Type;Name;FieldType;Value
+Cell;;;CLIENTE
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;OL/NETWORK/LCL
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;CO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;DESCRIZIONE
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Reti/Impianti TLC
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Reti/Impianti Gas-Acqua/Teleriscaldamento
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Reti/Impianti Energia (*)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Impianti termici/condizionamento
+Cell;;;AUDITOR
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;N. SQUADRA 
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;DATA
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;RAG. SOCIALE SUBAPPALTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;SQUADRA SUBAPPALTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;VERIFICA PERSONALE PRESENTE IN CANTIERE
+Cell;;;COGNOME
+Cell;;;NOME
+Cell;;;ANNOTAZIONE
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;VERIFICA MEZZI PRESENTI IN CANTIERE
+Cell;;; CESPITE
+Cell;;;ANNOTAZIONI
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;PERSONALE
+Cell;;;Descrizione verifica
+Cell;;;Esito
+Cell;;;Riscontri
+Cell;;;Vademecum
+Cell;;;
+Cell;;;OK
+Cell;;;KO
+Cell;;;NA
+Cell;;;
+Cell;;;
+Cell;;;P1
+Cell;;;Il personale è munito del tesserino di riconoscimento?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Presenza del tesserino
+Cell;;;P2
+Cell;;;In cantiere è presente il preposto?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Verifica attestato valido e nomina
+Cell;;;P3
+Cell;;;Sono stati effettuati i corsi necessari per svolgere l’attività prevista in cantiere (p.e. gruista, MMT, lavori in altezza cronotachigrafo, etc)?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Verifica attestati validi
+Cell;;;P4
+Cell;;;I dipendenti che utilizzano mezzi superiori ai 35q, sono in possesso di patente C? Hanno il CQC e la carta tachigrafica?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Verifica patente e validità
+Cell;;;P5
+Cell;;;Il personale è dotato dei dispositivi di protezione individuale (DPI) adeguati all'attività svolta?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Verifica dei dpi presenti rispetto all’attività da svolgere
+Cell;;;P6
+Cell;;;Il personale ha a disposizione attrezzi/dispositivi "antinfortunistici" (p.e.: saggiapalo, antisfilo, piedini regolabili, scorripalo, esplosimetro, messa a terra)?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Verifica dei dispositivi presenti rispetto all’attività da svolgere
+Cell;;;P7
+Cell;;;Il personale utilizza i dispositivi e gli attrezzi che ha a disposizione al fine di prevenire incidenti/infortuni e salvaguardare l'incolumità propria e di terzi?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;P8
+Cell;;;Il personale conosce e applica le norme e le disposizioni relative alla sicurezza sul luogo di lavoro relative all'attività in corso di svolgimento?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;P9
+Cell;;;È presente e nominato il personale incaricato alla gestione delle emergenze? (antincendio e primo soccorso)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Verifica attestato valido e nomina
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;      
+Cell;;;
+Cell;;;DOCUMENTAZIONE
+Cell;;;Descrizione verifica
+Cell;;;Esito
+Cell;;;Riscontri
+Cell;;;Vademecum
+Cell;;;
+Cell;;;OK
+Cell;;;KO
+Cell;;;NA
+Cell;;;
+Cell;;;
+Cell;;;D1
+Cell;;;Sul posto di lavoro è disponibile la documentazione di sicurezza necessaria e prevista in relazione ai lavori ed ai rischi, per prevenire danneggiamenti a servizi/impianti interferenti (p.e. piano operativo di sicurezza/piano di sicurezza e coordinamento/notifica preliminare/piano di emergenza/permessi allo scavo)? Se no sono state adottate misure alternative idonee?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Presenza di POS/Permessi/Notifica/Ordinanze
+Cell;;;D2
+Cell;;;Sono presenti le schede di sicurezza prodotto, dei prodotti pericolosi e/o infiammabili presenti in cantiere?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Presenza della SDS dei prodotti pericolosi/infiammabili presenti in cantiere
+Cell;;;D3
+Cell;;;Il personale presente in cantiere, è riportato nella lista del personale all’interno del POS?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Presenza Elenco Personale e verifica di quelli presenti in cantiere
+Cell;;;D4
+Cell;;;Sono presenti sul camion LUL, taratura cronotachigrafo, Possesso dei fogli di registrazione (in gergo “dischi”), Licenza di trasporto in conto proprio?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;CHECK LIST DI AUDIT IN CANTIERE (SICUREZZA / AMBIENTE)
+Cell;;;MRQ 134 rev. 6 del 20/10/2024ev. 4 del 12/07/2024

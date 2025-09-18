@@ -1,0 +1,70 @@
+Type;Name;FieldType;Value
+Cell;;;DESCRIZIONE:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;COSTRUTTORE:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;N. CESPITE/COD. IDENTIFICATIVO:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;PORTATA MAX AMMESSA:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;N. SQUADRA:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;DATA DI ACQUISTO:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;DATA DI MESSA IN ESERCIZIO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;
+Cell;;; Il controllo TRIMESTRALE si effettua verificando visivamente l’integrità della fascia/fune/catena:  non deve essere sfilacciata, non deve presentare tagli, incisioni, abrasioni, non deve presentare rotture di ganci (in caso di catene), deve essere leggibile e presente la targhetta della portata, la spirale di avvolgimento dei fili deve essere integra (in caso di fune), l’estremità deve essere integra.  
+Cell;;;PERIODO
+Cell;;;DATA
+Cell;;;ESITO VERIFICA
+Cell;;;N. SQUADRA/FIRMA
+Cell;;;NOTE
+Cell;;;31/03
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;30/06
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;30/09
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;31/12
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Il presente documento è di proprietà di VALTELLINA S.p.A. e non può essere in alcun modo divulgato o diffuso all’esterno se non per l’uso per cui è destinato
+Cell;;;
+Cell;;;VERIFICA FUNZIONALITA’ FUNI, FASCE E CATENE
+Cell;;;MRQ 182 - Rev. 3 del 02/02/2024 – Pag. PAGE  \* Arabic  \* MERGEFORMAT1 di NUMPAGES  \* Arabic  \* MERGEFORMAT1

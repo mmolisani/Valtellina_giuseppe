@@ -1,0 +1,194 @@
+Type;Name;FieldType;Value
+Cell;;;CLIENTE
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;OL/NETWORK
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;CO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;COMUNE E ATTIVITA’
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;BUDDY PARTNER
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;
+Cell;;;DATA
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Lavoratori presenti in cantiere (matricola, cognome e nome):  FORMTEXT      
+FormField;Testo1;70;
+Cell;;;SICUREZZA
+Cell;;;Cod.
+Cell;;;Descrizione verifica
+Cell;;;Esito
+Cell;;;Riscontri
+Cell;;;Gestione NC
+Cell;;;
+Cell;;;
+Cell;;;OK
+Cell;;;KO
+Cell;;;NA
+Cell;;;
+Cell;;;trattamento
+Cell;;;Data Reg.
+Cell;;;Esito Ver.
+Cell;;;Data Ver.
+Cell;;;1
+Cell;;;Il personale possiede e indossa la seguente dotazione? Tesserino di riconoscimento DPI idonei all’attività
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;
+Cell;;; FORMCHECKBOX  OK  FORMCHECKBOX  KO
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+Cell;;;
+Cell;;;2
+Cell;;;E’ disponibile e funzionante tutta l’attrezzatura necessaria, compresi i dispositivi per la sicurezza e la segnaletica adeguata?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;
+Cell;;; FORMCHECKBOX  OK  FORMCHECKBOX  KO
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+Cell;;;
+Cell;;;3
+Cell;;;Sono state attuate tutte le istruzioni per la sicurezza elettrica? Verifica assenza di tensione sulla linea Messa a terra e in cortocircuito Installazione di dispositivi equipotenziali
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;
+Cell;;; FORMCHECKBOX  OK  FORMCHECKBOX  KO
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+Cell;;;
+Cell;;;4
+Cell;;;E’ disponibile l’estintore?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;
+Cell;;; FORMCHECKBOX  OK  FORMCHECKBOX  KO
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+Cell;;;
+Cell;;;5
+Cell;;;E’ disponibile il pacchetto di medicazione?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;
+Cell;;; FORMCHECKBOX  OK  FORMCHECKBOX  KO
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+Cell;;;
+Cell;;;6
+Cell;;;E’ presente la documentazione necessaria per la sicurezza e salute e per prevenire danneggiamenti a servizi e impianti? Descrivere quale (p.e. piano operativo di sicurezza, piano emergenza, permessi)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;
+Cell;;; FORMCHECKBOX  OK  FORMCHECKBOX  KO
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+Cell;;;
+Cell;;;7
+Cell;;;E’ possibile operare rispettando la “Nota tecnica” e le istruzioni di sicurezza operative previste per l’attività?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;
+Cell;;; FORMCHECKBOX  OK  FORMCHECKBOX  KO
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+Cell;;;
+Cell;;;8
+Cell;;;Il personale è formato in materia di sicurezza e salute e sui rischi specifici dell’attività da svolgere?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;
+Cell;;; FORMCHECKBOX  OK  FORMCHECKBOX  KO
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+Cell;;;
+Cell;;;9
+Cell;;;Sono a disposizione tutte le informazioni per iniziare il lavoro?
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;
+Cell;;; FORMCHECKBOX  OK  FORMCHECKBOX  KO
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+Cell;;;
+Cell;;;Note: 
+Cell;;;
+Cell;;;Timbro e firma Caposquadra/AT/RCO/Datore di Lavoro/RSPP
+Cell;;;
+Cell;;;Rev. 2 del 14/04/2023
+Cell;;;
+Cell;;;Pagina  PAGE 1 di  NUMPAGES  3
+Cell;;;Il presente documento è di proprietà di VALTELLINA S.p.A. e non può essere in alcun modo divulgato o diffuso all’esterno se non per l’uso per cui è destinato
+Cell;;;
+Cell;;;ORGANIZZAZIONE DEL CANTIERE SICUREZZA PRE JOB CROSS BUDDY
+Cell;;;Codice: MRQ 134_2

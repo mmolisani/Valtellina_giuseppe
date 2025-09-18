@@ -1,0 +1,195 @@
+Type;Name;FieldType;Value
+Cell;;;Cliente
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Punti 
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;LDO/ODA/LCL
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;COMUNE DI:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Il presente modello deve essere compilato prima dell’inizio del cantiere per informare gli operatori sulle specifiche attività da svolgere e comunicare i relativi rischi esistenti nell’ambiente di lavoro al fine di adottare le opportune misure di prevenzione
+Cell;;;DATA
+Cell;;;ORA
+Cell;;;PREPOSTO AI LAVORI (PL)
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;CANTIERE (denominazione ed indirizzo)
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Il preposto ai lavori ha radunato gli operatori sotto indicati, prima dell’inizio dei lavori, al fine di fornire loro le adeguate informazioni per la corretta applicazione delle procedure di sicurezza e per coordinare le fasi dell’attività da svolgere
+Cell;;;ATTIVITA’ DA SVOLGERE
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;MT
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;BT
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Scavo
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;No Dig
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Attività aerea
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Posa/sostituzione
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Posa/sostituzione cavi
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Altro
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Posa/sostituzione recupero sostegni
+Cell;;;PUNTI OGGETTO DI ATTENZIONE (indicare con X se ricorre)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;AVVICENDAMENTO DEL PREPOSTO
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;ANALISI DOCUMENTAZIONE (POS, PREJOB, DVR, PSC, ETC)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;RISCHIO ELETTRICO (Verifica assenza tensione, M.A.T., C.C., equi potenzialità, etc)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;RISCHIO CADUTA DALL’ALTO (integrità sostegni, stabilità sostegni e manufatti, necessità controventatore, condizioni del suolo, etc)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;ALTRI RISCHI (cadute gravi, movimentazione carichi, caduta in piano, investimento, seppellimento, franamento, ambientali, etc)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;ATTRIBUZIONE COMPITI agli ADDETTI (fasi operative, “chi fa che cosa”, “come”, “quando”, etc)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;VERIFICA CONOSCENZA del LAVORO da SVOLGERE e delle PROCEDURE DI SICUREZZA
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;COMPORTAMENTI NON AMMESSI (attività in relazione alle proprie mansioni ed attribuzioni)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;MEZZI SPECIALI E ATTREZZATURE (completezza, efficienza, comportamenti e cautele da adottare, etc)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;IMPIEGO di MEZZI ACCESSO per LAVORI in ELEVAZIONE (autocestello, scale, staffe, scarpelle, ramponi, etc)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;MOVIMENTAZIONE dei CARICHI con MEZZI SPECIALI (gruisti, cestellisti, funi, braghe, catene, imbracature)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;DISPOSITIVI di PROTEZIONE COLLETTIVA (completezza, efficienza, idoneità, etc)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;DISPOSITIVI di PROTEZIONE INDIVIDUALE (completezza, efficienza, idoneità, etc)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;MISURE DI EMERGENZA/PRONTO SOCCORSO (estintore, pacchetto PS, copertura cellulare, kit assorbitori, etc)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;NEAR MISS (segnalazioni al Preposto, in caso di pericolo grave ed imminente o a fine lavoro)
+Cell;;;EVENTUALI NOTE DEL PREPOSTO E/O DEGLI OPERATORI
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;NOME E COGNOME
+Cell;;;FIRMA LEGGIBILE
+Cell;;;PREPOSTO AI LAVORI (PL)
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;LA MESSA A TERRA ED IN CORTO CIRCUITO SUL POSTO DI LAVORO E LA REALIZZAZIONE DELLA CONDIZIONE DI EQUIPOTENZIALITA’ COSTITUISCONO FATTORI FONDAMENTALI DI SICUREZZA CONTRO IL RISCHIO DI ELETTROCUZIONE
+Cell;;;
+Cell;;;NOME E COGNOME
+Cell;;;FIRMA LEGGIBILE
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;ADDETTO
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;Il presente documento è di proprietà di VALTELLINA SpA e non può essere in alcun modo divulgato o diffuso all’esterno se non per l’uso per cui è destinato
+Cell;;;
+Cell;;;PREJOB CHECK
+Cell;;;MRQ 134_3 Rev. 2 del 28/08/2024 – Pag. PAGE1 di NUMPAGES1
+Cell;;;

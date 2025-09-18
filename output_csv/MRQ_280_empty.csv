@@ -1,0 +1,193 @@
+Type;Name;FieldType;Value
+Cell;;;Anno
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Data controllo
+Cell;;; FORMTEXT      
+FormField;Testo2;70;
+Cell;;;Auditor
+Cell;;; FORMTEXT      
+FormField;Testo2;70;
+Cell;;;Numero settimana
+Cell;;; FORMTEXT      
+FormField;Testo2;70;
+Cell;;;N° Contratto
+Cell;;; FORMTEXT      
+FormField;Testo2;70;
+Cell;;;LCL
+Cell;;; FORMTEXT      
+FormField;Testo2;70;
+Cell;;;Impresa esecutrice del controllo
+Cell;;; FORMTEXT      
+FormField;Testo2;70;
+Cell;;;Impresa controllata
+Cell;;; FORMTEXT      
+FormField;Testo2;70;
+Cell;;;Numero squadra
+Cell;;; FORMTEXT      
+FormField;Testo2;70;
+Cell;;;Numero componenti squadra
+Cell;;; FORMTEXT      
+FormField;Testo2;70;
+Cell;;;Nominativi componenti squadra
+Cell;;; FORMTEXT      
+FormField;Testo2;70;
+Cell;;; Cod.
+Cell;;;                                                        Descrizione
+Cell;;;  Livello di gravità **
+Cell;;;  C
+Cell;;;  NC
+Cell;;;  NA
+Cell;;; Controlli generali
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;; 1.1
+Cell;;;I lavoratori all'interno dell'area di lavoro sono chiaramente individuati e coincidono con quelli autorizzati/elencati nella documentazione di lavoro (consegna aree, verbali, etc.).
+Cell;;; GG
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.2
+Cell;;;Le attrezzature di primo soccorso e antincendio e per il recupero dell'infortunato sono presenti, idonee ed efficienti.
+Cell;;;G
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.3
+Cell;;;Il preposto ai lavori in cantiere è individuato, è presente e supervisiona l'attività.
+Cell;;;GR
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.4
+Cell;;;Il personale ha il profilo e la qualifica previsto, la formazione/informazione necessari per le metodologie di lavoro svolte, le competenze professionali richieste per i rischi dei lavori in corso. (*) leggi ad es. elettrico, altezza, etc
+Cell;;;G
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.5
+Cell;;;Il Pre-Job Check è stato effettuato, è documentato, è conforme all'attività ed è stata verificata la comprensione linguistica dei contenuti.
+Cell;;;GG
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.6
+Cell;;;Il POS e il PSC dove previsto, prendono in considerazione i rischi presenti nel luogo di lavoro, i rischi specifici dell'attività e gli aspetti inerenti alle interferenze.
+Cell;;;GG
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.7
+Cell;;;I DPI ed i DPC in uso o da utilizzare sono disponibili nell'area di lavoro, efficienti e idonei (marcati/certificati a norma standard di riferimento).
+Cell;;;G
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.8
+Cell;;;I DPI specifici per le attività in corso sono indossati e utilizzati correttamente.
+Cell;;;GG
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.9
+Cell;;;L'attrezzatura disponibile nell'area di lavoro in uso o da utilizzare è adeguata, integra e funzionante, certificata e controllata periodicamente con istruzioni di installazione, uso e manutenzione.
+Cell;;;G
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.10
+Cell;;;L'attrezzatura di lavoro è utilizzata correttamente.
+Cell;;;G
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;; 1.11
+Cell;;;I veicoli, i macchinari (camion, gru, escavatori, cestelli, etc.) sono autorizzati, adeguati per il lavoro, integri, funzionanti, certificati, controllati secondo legge.
+Cell;;; G
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.12
+Cell;;;Le attrezzature, i veicoli ed i macchinari di cantiere (camion, gru, escavatori, cestelli, etc.) sono autorizzati, correttamente utilizzati e stabili rispetto al terreno
+Cell;;;GG
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.13*
+Cell;;;Il piano di emergenza è disponibile, adeguato alla tipologia ed entità dei lavori, completo e di facile attuazione con indicazione delle vie di fuga e dei punti di raccolta.
+Cell;;;GG
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.14*
+Cell;;;I numeri di telefono per la segnalazione delle emergenze, sono chiaramente segnalati all'interno delle aree di lavoro ed in corrispondenza delle postazioni telefoniche/citofoniche. Inoltre sono di semplice utilizzo e funzionanti.
+Cell;;;G
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.15*
+Cell;;;I visitatori sono accompagnati in qualsiasi momento e non interferiscono con l'attività in corso.
+Cell;;;G
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.16
+Cell;;;Il permesso/piano di lavoro e/o la consegna aree/impianto è rilasciato, presente, gestito e rispettato.
+Cell;;;GR
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;Livello di gravità
+Cell;;;C
+Cell;;;NC
+Cell;;;NA
+Cell;;;1.17
+Cell;;;Sono disponibili procedure/metodi di lavoro per l’esecuzione delle attività.
+Cell;;;GG
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.18
+Cell;;;Le attività con rischio generico e/o diverso da quello specifico/prevalente del lavoro (*) sono svolte secondo le Norme, le Procedure Operative dell'impresa, le Condizioni/Requisiti contrattuali HSE (*) leggi ad es. elettrico, altezza, etc.
+Cell;;;GG
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.19
+Cell;;;Si applicano in maniera completa le istruzioni fornite dai segnali di sicurezza.
+Cell;;;G
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.20
+Cell;;;Tutti i lavoratori conoscono e applicano la "STOP WORK POLICY".
+Cell;;;G
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.21
+Cell;;;Le condizioni meteorologiche sono compatibili con lo svolgimento delle attività pianificate.
+Cell;;;G
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;; 1.22
+Cell;;;I luoghi di lavoro sono mantenuti in condizioni di pulizia adeguata e le sostanze e/o materiali sono opportunamente stoccate.
+Cell;;; G
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;1.23
+Cell;;;I lavoratori devono essere visibili a tutti i livelli di luce indossando indumenti/DPI riflettenti ad alta visibilità (ad es. in presenza di traffico veicolare o in condizioni di scarsa visibilità).
+Cell;;;G
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;Il presente documento è di proprietà di VALTELLINA S.p.A. e non può essere in alcun modo divulgato o diffuso all’esterno se non per l’uso per cui è destinato
+Cell;;;
+Cell;;;CHECK LIST DI CONTROLLO - ENEL 
+Cell;;; MRQ 280 Rev. 1 del 04/03/2025 - Pag. PAGE  \* Arabic  \* MERGEFORMAT1 di NUMPAGES  \* Arabic  \* MERGEFORMAT1

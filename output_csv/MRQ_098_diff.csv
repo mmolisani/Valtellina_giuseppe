@@ -1,0 +1,19 @@
+Type;Name;FieldType;Value
+Cell;;;Data  FORMTEXT 11/09/2025
+Cell;;;C.O.  FORMTEXT cosa sia non so
+Cell;;;AT  FORMTEXT roma tiburtina
+Cell;;;OL/NETWORK:  FORMTEXT giovanni
+Cell;;;Dal:  FORMTEXT 12/02/2025
+Cell;;;Al:  FORMTEXT 11/12/2025
+Cell;;; FORMTEXT san giuliano terme vicino la piazzetta presente lì al baretto eh sì proprio lì
+FormField;Controllo1;71;checked
+Cell;;;Descrizione intervento (sintesi):  FORMTEXT na crema frate proprio sai top
+FormField;Controllo1;71;checked
+Cell;;;Ragione Sociale Subappalto:  FORMTEXT azienda
+Cell;;;Attività Subappaltate:  FORMTEXT un tot
+FormField;Controllo1;71;checked
+Cell;;;Descrizione:  FORMTEXT jdfhasdfas
+Cell;;;Note:  FORMTEXT  vufangsdiubfd
+FormField;Controllo1;71;checked
+FormField;Controllo1;71;checked
+Cell;;; Riscontri:  FORMTEXT saggissimi chiacchieroni

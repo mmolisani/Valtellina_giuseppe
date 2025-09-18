@@ -1,0 +1,88 @@
+Type;Name;FieldType;Value
+Cell;;;LUOGO
+Cell;;;
+Cell;;;DATA
+Cell;;;
+Cell;;;ORA
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;N. SQUADRA
+Cell;;;
+Cell;;;NOME E COGNOME CAPOSQUADRA
+Cell;;;
+Cell;;;Partecipanti: 
+Cell;;;
+Cell;;;Auditor/Osservatore:
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;
+FormField;Controllo6;71;
+Cell;;; FORMCHECKBOX  scoppio/foratura pneumatico
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX  spargimento merci
+FormField;Controllo1;71;
+Cell;;; 
+Cell;;; FORMCHECKBOX  incidente o avaria meccanica 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX  collisione con il cantiere predisposto 
+FormField;Controllo1;71;
+Cell;;; 
+FormField;Controllo6;71;
+Cell;;; FORMCHECKBOX  rottura sotto servizi
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX  rottura mezzi meccanici
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX  sversamento di gasolio  
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX  instal., gest. disinstal. degli impianti di condizionamento/riscaldamento 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX  gestione attività con presenza di campi elettromagnetici 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX  stoccaggio materiale inquinante 
+FormField;Controllo1;71;
+FormField;Controllo6;71;
+Cell;;; FORMCHECKBOX  incendio servizi
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX  incendio mezzi meccanici
+FormField;Controllo1;71;
+Cell;;;
+Cell;;; FORMCHECKBOX  infortunio 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX  malore 
+FormField;Controllo1;71;
+Cell;;;
+Cell;;; FORMTEXT       
+FormField;Testo1;70;
+Cell;;;ESITO  FORMCHECKBOX  Ottimo
+FormField;Controllo2;71;
+Cell;;; FORMCHECKBOX  Buono
+FormField;Controllo3;71;
+Cell;;; FORMCHECKBOX  Sufficiente
+FormField;Controllo4;71;
+Cell;;; FORMCHECKBOX  Scarso
+FormField;Controllo5;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;FIRMA OSSERVATORE/AUDITOR:
+Cell;;;
+Cell;;;FIRMA CAPOSQUADRA
+Cell;;;
+Cell;;;Il presente documento è di proprietà di VALTELLINA S.p.A. e non può essere in alcun modo divulgato o diffuso all’esterno se non per l’uso per cui è destinato
+Cell;;;
+Cell;;;VERBALE PROVA DI EMERGENZA DI CANTIERE
+Cell;;;MRQ 029 Rev. 4 del 21/01/2025 – Pag. PAGE  \* Arabic  \* MERGEFORMAT1 di NUMPAGES  \* Arabic  \* MERGEFORMAT1

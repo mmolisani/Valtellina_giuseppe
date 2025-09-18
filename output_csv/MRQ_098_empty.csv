@@ -1,0 +1,228 @@
+Type;Name;FieldType;Value
+Cell;;;Data  FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;C.O.  FORMTEXT      
+FormField;Testo2;70;
+Cell;;;
+Cell;;;AT  FORMTEXT      
+FormField;Testo3;70;
+Cell;;;
+Cell;;;OL/NETWORK:  FORMTEXT      
+FormField;Testo4;70;
+Cell;;;Periodo esecuzione lavori:
+Cell;;;
+Cell;;;Dal:  FORMTEXT      
+FormField;;70;
+Cell;;;
+Cell;;;Al:  FORMTEXT      
+FormField;;70;
+Cell;;;Luogo di intervento
+Cell;;; FORMTEXT      
+FormField;Testo2;70;
+Cell;;;Attività di manutenzione:
+Cell;;; FORMCHECKBOX  Sì
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX  No
+FormField;Controllo1;71;
+Cell;;;
+Cell;;; 
+Cell;;;Descrizione intervento (sintesi):  FORMTEXT      
+FormField;Testo5;70;
+Cell;;;Modalità esecuzione intervento
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Personale VALTELLINA
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Ausilio di Subappalto
+Cell;;;Ragione Sociale Subappalto:  FORMTEXT      
+FormField;Testo6;70;
+Cell;;;
+Cell;;;Attività Subappaltate:  FORMTEXT      
+FormField;Testo6;70;
+Cell;;;Siti contaminati:
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Sì
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;No
+Cell;;;Descrizione:  FORMTEXT      
+FormField;Testo7;70;
+Cell;;;Sopralluogo effettuato:
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Sì
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;No
+Cell;;;Data:  FORMTEXT      
+FormField;Testo7;70;
+Cell;;;Situazioni potenziali di emergenza:
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Sì
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;No
+Cell;;;Descrizione:  FORMTEXT      
+FormField;Testo7;70;
+Cell;;;Presenza di tombini di scolo acque
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;Sì
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;No
+Cell;;;Note:  FORMTEXT      
+FormField;Testo7;70;
+Cell;;; Interferenze:
+Cell;;;  FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; Aeree
+Cell;;;  FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; Sotterranee
+Cell;;; Situazione dei Coordinamenti:  FORMTEXT      
+FormField;Testo11;70;
+Cell;;; Analisi preliminari:
+Cell;;;  FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; Saggi
+Cell;;;  FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; Indagini georadar o assimilabili
+Cell;;; Riscontri:  FORMTEXT      
+FormField;Testo11;70;
+Cell;;;Presenza edifici sensibili (ospedali, scuole, chiese) Indicare denominazione/ubicazione
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo11;70;
+Cell;;;
+Cell;;;
+Cell;;; FORMTEXT      
+FormField;Testo11;70;
+Cell;;;
+Cell;;;
+Cell;;; FORMTEXT      
+FormField;Testo11;70;
+Cell;;;
+Cell;;;
+Cell;;; FORMTEXT      
+FormField;Testo11;70;
+Cell;;;Note a seguito sopralluogo:  FORMTEXT      
+FormField;Testo5;70;
+Cell;;;1
+Cell;;;Utilizzo Infrastrutture sotterranee esistenti
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;
+Cell;;;2
+Cell;;;Minitrincea
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;3
+Cell;;;Utilizzo palificazioni esistenti
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;4
+Cell;;;Scavo in terreno vegetale
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;
+Cell;;;5
+Cell;;;Utilizzo di sistemi “NO DIG”
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;6
+Cell;;;Scavo in banchina
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;1
+Cell;;;Posa terminazioni esterne
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;
+Cell;;;2
+Cell;;;Posa cavi aerei su edificio
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;
+Cell;;;3
+Cell;;;Posa cavi aerei su palificazione
+Cell;;; FORMCHECKBOX 
+FormField;;71;
+Cell;;;4
+Cell;;;Scavo in carreggiata
+Cell;;; FORMCHECKBOX 
+FormField;;71;
+Cell;;;
+Cell;;;5
+Cell;;;Scavo per buca giunto o assimilato
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;
+Cell;;;6
+Cell;;;Produzione rocce e terre di scavo
+Cell;;; FORMCHECKBOX 
+FormField;;71;
+Cell;;;7
+Cell;;;Posa carpenteria
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;
+Cell;;;8
+Cell;;;Posa pannelli fotovoltaici a terra
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;
+Cell;;;9
+Cell;;;Saldatura
+Cell;;; FORMCHECKBOX 
+FormField;;71;
+Cell;;;10
+Cell;;;Posa/sostituzione nuovi pali
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;VTR
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;Pino CXS
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;VTR Colorati
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;Cemento
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;Metallo
+Cell;;;11
+Cell;;;Produzione altri rifiuti
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;Sì
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;No
+Cell;;;Descrizione:  FORMTEXT      
+FormField;Testo8;70;
+Cell;;;12
+Cell;;;Materiali con PCB
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;Sì
+Cell;;; FORMCHECKBOX 
+FormField;Controllo2;71;
+Cell;;;No
+Cell;;;Descrizione:  FORMTEXT      
+FormField;Testo8;70;
+Cell;;;ANALISI DEGLI IMPATTI AMBIENTALI
+Cell;;;
+Cell;;;Prescriz. legali
+Cell;;;Il presente documento è di proprietà di VALTELLINA S.p.A. e non può essere in alcun modo divulgato o diffuso all’esterno se non per l’uso per cui è destinato
+Cell;;;
+Cell;;;ANALISI IMPATTO AMBIENTALE DEL CANTIERE
+Cell;;; MRQ 098 Rev. 6 del 24/04/2024 – Pag. PAGE  \* Arabic  \* MERGEFORMAT1 di NUMPAGES  \* Arabic  \* MERGEFORMAT2

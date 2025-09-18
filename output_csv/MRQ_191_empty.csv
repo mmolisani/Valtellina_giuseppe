@@ -1,0 +1,209 @@
+Type;Name;FieldType;Value
+Cell;;;DATA VERIFICA
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;VERIFICATO DA:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;SCALA A SFILO MANUALE
+Cell;;;COSTRUTTORE:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;MODELLO:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;N. CESPITE/ COD. IDENTIFICATIVO:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;PORTATA MAX:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;N. SQUADRA:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;DATA DI ACQUISTO:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;CONTROLLO ANNUALE: si effettua verificando visivamente l’integrità della scala
+Cell;;;ESITO
+Cell;;;
+Cell;;;OK
+Cell;;;KO
+Cell;;;NA
+Cell;;;Deve essere presente la targhetta adesiva con Produttore, Data di fabbricazione, Modello, Normativa vigente e Portata massima
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;Deve essere presente il Manuale/ il Libretto d’istruzioni per impiego e manutenzione
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;Devono essere presenti tutti gli elementi della scala:
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.a Tronchi (base, tronchi intermedi, cima)
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.b montanti
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.c gradini/pioli
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.d stabilizzatore di base o base d’appoggio con piedi regolabili
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.e elementi antiscivolo (piedi antisdrucciolo inferiori, puntali inferiori e superiori)
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.f staffe/ramponi d’aggancio e staffe di scorrimento
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.i Rotelle/ ruote di scorrimento e relativo supporto (se in dotazione)
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.g Poggiapalo: rulli, sistema di ancoraggio e cinghia (se in dotazione)
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.h Rompitratta (se in dotazione)
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;I montanti e i pioli non devono presentare segni di deterioramento, cedimenti, piegature, flessioni, deformazioni, ammaccature, fessurazioni, cricche, crepe o spaccature
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;Le saldature, le viti, la bulloneria o i rivetti di fissaggio devono essere integri
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;I gradini / pioli devono essere puliti, asciutti ed esenti da sostanze oleose, grassi, fango, vernici fresche o ghiaccio/neve
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;Le staffe/ramponi d’aggancio e le staffe di scorrimento non devono presentare segni di deterioramento, cedimenti, piegature, flessioni, deformazioni, ammaccature, fessurazioni, cricche, crepe o spaccature
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;Non devono essere presenti eccessivi giochi nelle cerniere
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;Se presenti verificare lo scorrimento e lo stato di usura dei rulli Rotelle/ ruote di scorrimento e l’integrità del relativo supporto (se in dotazione)
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;Se presente il poggiapalo, verificare l’integrità del sistema di ancoraggio, lo scorrimento e lo stato di usura dei rulli. La cinghia in tessuto non deve essere sfilacciata, non deve presentare tagli, incisioni, abrasioni. Si consiglia di sostituire la cinghia ogni 12 mesi
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;Se presente il rompitratta, non deve presentare segni di deterioramento, cedimenti, piegature, flessioni, deformazioni, ammaccature, fessurazioni, cricche, crepe o spaccature
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;I piedini di gomma / plastica antiscivolo devono essere inseriti correttamente nella loro sede
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;Verificare lo stato d’usura dei piedi e dei puntali in gomma / plastica. Si consiglia di sostituire i piedi e i puntali ogni 12 mesi.
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;ESITO CONTROLLO
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;DATA VERIFICA
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;VERIFICATO DA:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;SCALA A SFILO CON FUNE
+Cell;;;COSTRUTTORE:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;MODELLO:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;N. CESPITE/ COD. IDENTIFICATIVO:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;PORTATA MAX:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;N. SQUADRA:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;DATA DI ACQUISTO:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;CONTROLLO ANNUALE: si effettua verificando visivamente l’integrità della scala
+Cell;;;ESITO
+Cell;;;
+Cell;;;OK
+Cell;;;KO
+Cell;;;NA
+Cell;;;Deve essere presente la targhetta adesiva con Produttore, Data di fabbricazione, Modello, Normativa vigente e Portata massima
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;Deve essere presente il Manuale/ il Libretto d’istruzioni per impiego e manutenzione
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;Devono essere presenti tutti gli elementi della scala:
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.a Tronchi (base, tronchi intermedi, cima)
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.b montanti
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.c gradini/pioli
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.d stabilizzatore di base o base d’appoggio con piedi regolabili
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.e elementi antiscivolo (piedi antisdrucciolo inferiori, puntali inferiori e superiori)
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.f staffe/ramponi d’aggancio e staffe di scorrimento
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.h Saltarello e Carrucola di rimando della fune
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.i Rotelle/ ruote di scorrimento e relativo supporto (se in dotazione)
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.g Poggiapalo: rulli, sistema di ancoraggio e cinghia (se in dotazione)
+Cell;;;
+Cell;;;
+Cell;;;
+Cell;;;3.h Rompitratta (se in dotazione)
+Cell;;;
+Cell;;;Il presente documento è di proprietà di VALTELLINA S.p.A. e non può essere in alcun modo divulgato o diffuso all’esterno se non per l’uso per cui è destinato
+Cell;;;
+Cell;;;SCHEDA DI VERIFICA ANNUALE SCALE
+Cell;;;MRQ 191- Rev. 2 del 20/06/2024 – Pag. PAGE  \* Arabic  \* MERGEFORMAT1 di NUMPAGES  \* Arabic  \* MERGEFORMAT10

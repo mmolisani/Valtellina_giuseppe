@@ -1,0 +1,96 @@
+Type;Name;FieldType;Value
+Cell;;;TARGA DEL MEZZO:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;N. CESPITE/MATRICOLA ESTINTORE:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;KG. ESTINTORE:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Data del controllo (gg/mm/aaaa)
+Cell;;;Esito del controllo
+Cell;;;Firma
+Cell;;;Eventuali note/segnalazioni
+Cell;;;
+Cell;;;OK
+Cell;;;KO
+Cell;;;
+Cell;;;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;N. CESPITE/MATRICOLA ESTINTORE:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;KG. ESTINTORE:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Data del controllo (gg/mm/aaaa)
+Cell;;;Esito del controllo
+Cell;;;Firma
+Cell;;;Eventuali note/segnalazioni
+Cell;;;
+Cell;;;OK
+Cell;;;KO
+Cell;;;
+Cell;;;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Data del controllo (gg/mm/aaaa)
+Cell;;;Firma
+Cell;;;Eventuali note/segnalazioni
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Data prossimo controllo (*) (gg/mm/aaaa)
+Cell;;;Firma
+Cell;;;Eventuali note/segnalazioni
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Il presente documento è di proprietà di VALTELLINA S.p.A. e non può essere in alcun modo divulgato o diffuso all’esterno se non per l’uso per cui è destinato
+Cell;;;
+Cell;;;VERIFICA ESTINTORI E CASSETTA PS 
+Cell;;;MRQ 274 - Rev. 1 del 05/07/2024 – Pag. PAGE  \* Arabic  \* MERGEFORMAT1 di NUMPAGES  \* Arabic  \* MERGEFORMAT1

@@ -1,0 +1,54 @@
+Type;Name;FieldType;Value
+Cell;;;NOME E COGNOME UTILIZZATORE:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;DATA CONSEGNA:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;MATRICOLA:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;N. CESPITE:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;TIPOLOGIA IMBRACATURA:
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;
+Cell;;;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Controllo1;71;
+FormField;Testo2;70;
+Cell;;;Il presente documento è di proprietà di VALTELLINA S.p.A. e non può essere in alcun modo divulgato o diffuso all’esterno se non per l’uso per cui è destinato
+Cell;;;
+Cell;;;VERBALE CONSEGNA IMBRACATURA
+Cell;;;MRQ 301 - Rev. 1 del 08/04/2025 – Pag. PAGE  \* Arabic  \* MERGEFORMAT1 di NUMPAGES  \* Arabic  \* MERGEFORMAT1

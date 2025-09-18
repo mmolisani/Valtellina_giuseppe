@@ -1,0 +1,109 @@
+Type;Name;FieldType;Value
+Cell;;;Data
+Cell;;; FORMTEXT      
+FormField;Testo1;70;
+Cell;;;Ora 
+Cell;;; FORMTEXT      
+FormField;Testo2;70;
+Cell;;;Codice cabina
+Cell;;; FORMTEXT      
+FormField;Testo3;70;
+Cell;;;Indirizzo
+Cell;;; FORMTEXT      
+FormField;Testo4;70;
+Cell;;;Lavoro da eseguire (da elenco lavori PDL TIPO B)
+Cell;;; FORMTEXT      
+FormField;Testo5;70;
+Cell;;;Numero ODM / Codice Oracle
+Cell;;; FORMTEXT      
+FormField;Testo6;70;
+Cell;;;Preposto Operativo
+Cell;;; FORMTEXT      
+FormField;Testo7;70;
+Cell;;;Nominativi del personale che partecipa all’intervento
+Cell;;;  FORMTEXT      
+FormField;Testo8;70;
+Cell;;;Verifiche da eseguire prima e durante i lavori
+Cell;;;Esito
+Cell;;;
+Cell;;;OK
+Cell;;;KO
+Cell;;;1
+Cell;;;Verificare, senza accedere all’interno dei locali, che le caratteristiche geometriche della cabina/cameretta siano quelle previste per l’applicabilità della presente procedura (botola di accesso di dimensioni pari o superiori a 60 x 60 cm, presenza di scala di accesso, profondità superiore ai 4 mt.) e comunque che corrispondano alle dimensioni disponibili sugli applicativi gestionali
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;2
+Cell;;;Verificare che si svolgano SOLO le attività previste dal presente piano ed in particolare NON si svolgano attività che possano provocare inquinamento dell’atmosfera presente e/o produzione di gas tossico / nocivo quali ad esempio, saldatura, utilizzo di flambatore a gas per giunti termorestringenti, utilizzo di prodotti chimici inquinanti, ecc.
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;3
+Cell;;;Verificare che per lo svolgimento delle attività previste dal presente piano di lavoro ed elencate al punto “applicabilità del piano di lavoro” in corsivo* la composizione della squadra sia di almeno tre lavoratori
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;4
+Cell;;;Verificare la presenza di idoneo parapetto o di barriere di recinzione per chiusini e idonea segnaletica, come previsto dal codice della strada, sulla botola di accesso
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;5
+Cell;;;Verificare che ci sia la presenza della copertura telefonica prima di accedere all’interno dei locali
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;6
+Cell;;;Verificare la respirabilità e l’assenza di gas pericolosi dell’atmosfera presente all’interno della cabina/cameretta prima dell’accesso ad almeno a 3 livelli di quota differente 
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;7
+Cell;;;Assicurare sempre la presenza di operatore/i posizionati all’esterno della cabina con funzioni di controllo e vigilanza dei lavoratori che accedono all’interno della cabina
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;8
+Cell;;;Verificare la disponibilità sul posto di imbracature di sicurezza (es. sul mezzo) per favorire un eventuale recupero in caso di lieve infortunio e l’utilizzo delle stesse nel caso il sistema di accesso esponga a rischio di caduta (es. scala verticale di altezza sup. a 2 mt. priva di gabbia di protezione)
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;9
+Cell;;;Verificare che sia disponibile il rilevatore percentuale ossigeno e presenza gas inquinanti efficiente e che sia tenuto in funzione per tutta la permanenza in locale cabina, 
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;10
+Cell;;;Verificare che non siano presenti situazioni non previste che non consentano l’esecuzione del lavoro in sicurezza (allagamento, crollo parziale, avverse condizioni meteo, ecc.), 
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;11
+Cell;;;Verificare che lavoratori siano stati informati sui contenuti del Piano di lavoro e sulle modalità operative e di emergenza previste, 
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;;12
+Cell;;;Verificare che i lavoratori presenti siano a conoscenza che in caso di allarme del rilevatore gas l’attività deve essere immediatamente sospesa e gli operatori devono abbandonare la cabina
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+Cell;;; FORMCHECKBOX 
+FormField;Controllo1;71;
+FormField;Testo10;70;
+FormField;Testo11;70;
+FormField;Testo12;70;
+Cell;;;Il presente documento è di proprietà di VALTELLINA S.p.A. e non può essere in alcun modo divulgato o diffuso all’esterno se non per l’uso per cui è destinato
+Cell;;;
+Cell;;; Modulo di esecuzione intervento – TIPO B  
+Cell;;;MRQ 277 rev. 2 del 13/02/2025 - Pag. PAGE  \* Arabic  \* MERGEFORMAT1 di NUMPAGES  \* Arabic  \* MERGEFORMAT1
